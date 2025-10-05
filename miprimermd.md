@@ -13,9 +13,9 @@ def saludo():
     print("¡Hola, Markdown!")
 
 saludo()
+```
 
-
-##Lista ordenada
+## Lista ordenada
 
 1. Aprender la sintaxis básica
 
@@ -30,19 +30,19 @@ saludo()
 - Naranja
 
 
-##Enlace a una URL externa
+## Enlace a una URL externa
 [Visita el Club Castellón](https://www.cdcastellon.com) 
 
 
-##Enlace a otro fichero Markdown en otro Repo
-[Archivo alojado en otro repo](https://github.com/miguel4ngelrr/repo2_MiguelAngelRamirez/blob/00f89bdb9d49f931f96f458b62d685b84221b45a/Fichero_ExternoMD.md)
+## Enlace a otro fichero Markdown en otro Repo
+[Archivo alojado en otro repo](https://github.com/miguel4ngelrr/repo2_MiguelAngelRamirez/blob/main/Fichero_ExternoMD.md)
 
 
-##Una Imagen
-![Logo de Markdown](https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark,svg)
+## Una Imagen
+![Logo de Markdown](https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg)
 
 
-##Una Tabla
+## Una Tabla
 
 | Nombre | Edad | País      |
 |--------|------|-----------|
