@@ -38,7 +38,7 @@ saludo()
 [Archivo alojado en otro repo](https://github.com/miguel4ngelrr/repo2_MiguelAngelRamirez/blob/main/Fichero_ExternoMD.md)
 
 
-## Una Imagen
+## Una Imagen (si tienes el tema de color negro, te puede costar distinguirlo)
 ![Logo de Markdown](https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg)
 
 
